@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PAC-MAN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="wrapper">
+    <div id="header">
+      <span class="logo">PAC-MAN</span>
+      <div id="score-board">
+        <div class="score-item">
+          <div class="score-label">1UP</div>
+          <div class="score-value" id="score-display">00</div>
+        </div>
+        <div class="score-item">
+          <div class="score-label">HIGH SCORE</div>
+          <div class="score-value" id="high-score-display">00</div>
+        </div>
+        <div class="score-item">
+          <div class="score-label">LIVES</div>
+          <div id="lives-display"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="game-container">
+      <!-- Phaser canvas will be injected here -->
+    </div>
+
+    <div id="overlay" class="hidden">
+      <div id="overlay-content">
+        <div id="overlay-title"></div>
+        <div id="overlay-sub"></div>
+        <div id="overlay-btn-wrap">
+          <button id="overlay-btn">PRESS START</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Phaser 3 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

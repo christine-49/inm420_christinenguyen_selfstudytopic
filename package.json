@@ -1,0 +1,15 @@
+{
+  "name": "inm420_christinenguyen_selfstudytopic",
+  "version": "1.0.0",
+  "main": "game.js",
+  "scripts": {
+    "start": "lite-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
