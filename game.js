@@ -1,5 +1,5 @@
 // ════════════════════════════════════════════════════════
-//  PAC-MAN  –  Phaser 3 Implementation
+//  PAC-MAN  –  Phaser 3
 //  game.js
 // ════════════════════════════════════════════════════════
 
@@ -129,7 +129,7 @@ class GameScene extends Phaser.Scene {
     this._setupUI();
     this._setupTimers();
 
-    // Game state
+    // Game State
     this.gameRunning   = false;
     this.frightened    = false;
     this.frightenTimer = 0;
